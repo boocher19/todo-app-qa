@@ -44,9 +44,9 @@ after(async () => {
   await stop?.();
 });
 
-// 테스트마다 앱을 새로 켜서 항상 로그인 화면에서 시작한다
+// 테스트마다 저장된 할 일을 지우고 앱을 새로 켜서 항상 로그인 화면에서 시작한다
 beforeEach(async () => {
-  await driver.terminateApp(APP_ID);
+  await driver.execute('mobile: clearApp', { appId: APP_ID });
   await driver.activateApp(APP_ID);
   await byId('login_button').waitForDisplayed();
 });
@@ -172,12 +172,11 @@ test('TC-16 로그아웃', async () => {
   await byId('login_button').waitForDisplayed();
 });
 
-test('TC-17 로그아웃 후 다시 로그인하면 빈 목록', async () => {
+test('TC-17 로그아웃 후 다시 로그인해도 할 일 유지', async () => {
   await loginAsTestUser();
   await addTodo('우유 사기');
   await byId('logout_button').click();
   await byId('login_button').waitForDisplayed();
   await loginAsTestUser();
-  assert.deepEqual(await todoTitles(), []);
-  assert.equal(await byId('empty_text').isDisplayed(), true);
+  assert.deepEqual(await todoTitles(), ['우유 사기']);
 });
