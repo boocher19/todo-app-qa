@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">할 일 앱</string>
+
+    <!-- 테스트용 로그인 계정 -->
+    <string name="test_username" translatable="false">test</string>
+    <string name="test_password" translatable="false">1234</string>
+
+    <string name="username">아이디</string>
+    <string name="password">비밀번호</string>
+    <string name="login">로그인</string>
+    <string name="error_empty">아이디와 비밀번호를 입력하세요</string>
+    <string name="error_invalid">아이디 또는 비밀번호가 올바르지 않습니다</string>
+
+    <string name="welcome">%1$s님, 안녕하세요</string>
+    <string name="new_todo">할 일을 입력하세요</string>
+    <string name="add">추가</string>
+    <string name="delete">삭제</string>
+    <string name="delete_item">%1$s 삭제</string>
+    <string name="empty">할 일이 없습니다</string>
+    <string name="logout">로그아웃</string>
+</resources>
