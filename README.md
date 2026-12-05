@@ -53,7 +53,8 @@ AI 도구(Claude)와 함께 안드로이드 앱의 테스트 케이스(TC)를 �
 
 - JDK 17, Android SDK, `appium_test`라는 이름의 에뮬레이터
 - Node.js, 그리고 `node.exe`와 같은 폴더에 전역 설치한 Appium과 `uiautomator2` 드라이버
-- `e2e` 폴더에서 `npm install` 실행
+
+폴더 위치와 상관없이 실행됩니다. GitHub에서 내려받아 처음 실행하면 `e2e` 폴더의 테스트 패키지(`npm install`)를 자동으로 설치합니다. `ANDROID_HOME`, `JAVA_HOME` 환경 변수가 있으면 그 경로를 쓰고, 없으면 기본 설치 위치(`run-tests.cmd`에 적힘)를 씁니다.
 
 ## 참고
 
